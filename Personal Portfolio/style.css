@@ -139,7 +139,7 @@ nav a:hover {
 section h2 {
     font-family: Georgia, serif;
     font-size: 36px;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 /* Skills */
@@ -278,4 +278,24 @@ footer {
     height: 200px;
     object-fit: cover;
     border-radius: 10px;
+}
+.profile-image {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+    background-color: transparent;
+
+}
+
+.profile-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 15px rgba(0, 0, 0, 0.15);
+}
+.about h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #b58a67;
+    margin: 15px auto;
 }

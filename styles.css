@@ -97,3 +97,8 @@ font-size: large;
 header h1 {
   color: black;
 }
+
+.out-of-stock {
+  color: red;
+  font-weight: bold;
+}
